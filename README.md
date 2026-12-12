@@ -36,6 +36,7 @@
 - 🧪 I love **simulators**: physics, reactive systems, and tools that actually teach something.
 - 📺 I **stream** on Twitch.
 - 🌱 I'm learning **web development** and **Android apps**, and I know a bit of **Python**.
+- 🧩 I also build **mods for Claude Desktop** (a pixel mascot and a neon theme).
 - 🏆 I take part in **game jams**: *Still Typing...* was born at the Women Game Jam 2026.
 - 📍 Based in **Rosario, Argentina**.
 
@@ -44,11 +45,13 @@
 | Project | What it is | Stack |
 |---|---|---|
 | [**DopamineMaxxing**](https://dopaminemaxxingweb.vercel.app/) · [play](https://tamara1001.itch.io/dopaminemaxxing) | A tabletop incremental: roulette, dice board, fishing and an army that fights on its own while you play something else. Four casino-style minigames at once, with an upgrade tree. Free in the browser. | Unity · C# · WebGL |
-| [**SpellSimulator**](https://github.com/Tamara1001/SpellSimulator) · [play](https://tamara1001.itch.io/spellsimulator) | A spell sandbox: you draw runes, a local neural network recognizes them and the world reacts with physics. Online multiplayer, 1v1 duels, built with VR in mind. Based on cosykid's fan project. | Unity 6 · C# · Sentis · Netcode |
+| [**SpellSimulator**](https://github.com/Tamara1001/SpellSimulator) · [play](https://tamara1001.itch.io/glyphatelier) | A spell sandbox: you draw runes, a local neural network recognizes them and the world reacts with physics. Online multiplayer, 1v1 duels, built with VR in mind. Based on cosykid's fan project. | Unity 6 · C# · Sentis · Netcode |
 | [**LOTO Simulator**](https://github.com/Tamara1001/Capacitacion) · [play](https://tamara1001.itch.io/capacitacion-loto) | 3D workplace-training demo on lockout/tagout of hazardous energy, with guided and assessment modes. | Unity 6 · C# · Blender · WebGL |
 | [**Still Typing...**](https://github.com/Tamara1001/StillTyping) · [play](https://tamara1001.itch.io/stilltyping) | 2D narrative game for the Women Game Jam: build sentences under pressure to learn to say no. Tested with automated bots. | Unity 6 · C# · WebGL |
 | [**Fish or Die**](https://github.com/Tamara1001/FishOrDie) · [play](https://tamara1001.itch.io/fishordie) | Local party game for 2 to 6 players, one key each. Drop-in lobby and dynamic music. | Unity 2D · C# · Input System |
-| [**3D Ballistic Simulator**](https://github.com/Tamara1001/SimuladorBalistica) · [play](https://tamara1001.itch.io/simuladorbalistico) | Projectile physics with destructible structures, MVC architecture and cloud persistence. | Unity · C# · UGS |
+| [**3D Ballistic Simulator**](https://github.com/Tamara1001/SimuladorBalistica) | Projectile physics with destructible structures, MVC architecture and cloud persistence. | Unity · C# · UGS |
+| [**Package Sorting Station**](https://github.com/Tamara1001/ArticulationBody) · [play](https://tamara1001.itch.io/clasificacioncajas) | A parcel-sorting station built with `ArticulationBody`: 9 bodies, 4 joint types and 5 drives, measuring each box's height and mass before routing it to one of 4 destinations. | Unity · C# · Physics |
+| [**Mascota**](https://github.com/Tamara1001/claude-mascota) · [**Neon Rain**](https://github.com/Tamara1001/claude-neon-rain) | Two mods for Claude Desktop: a pixel mascot that reacts to what Claude is doing, plus a side panel with usage cards; and a rainy neon-city theme drawn in ASCII cells. | TypeScript · Claude mods |
 
 ### Currently learning
 🌐 Web development (React) · 📱 Android apps (.NET MAUI, C#) · 🐍 Python
@@ -67,6 +70,7 @@
 - 🧪 Me enamoran los **simuladores**: física, sistemas que reaccionan y herramientas que enseñan algo de verdad.
 - 📺 Hago **streams** en Twitch.
 - 🌱 Estoy aprendiendo **desarrollo web** y **apps Android**, y sé un poquito de **Python**.
+- 🧩 También armo **mods para Claude Desktop** (una mascota pixel y un tema neón).
 - 🏆 Participo en **game jams**: *Still Typing...* nació en la Women Game Jam 2026.
 - 📍 Vivo en **Rosario**, Argentina.
 
@@ -75,11 +79,13 @@
 | | Proyecto | Qué es | Stack |
 |:-:|---|---|---|
 | 🎰 | [**DopamineMaxxing**](https://dopaminemaxxingweb.vercel.app/) · [jugar](https://tamara1001.itch.io/dopaminemaxxing) | Incremental de mesa: ruleta, tablero de dados, pesca y un ejército que pelea solo mientras jugás otra cosa. Cuatro minijuegos de salón a la vez, con árbol de mejoras. Gratis en el navegador. | Unity · C# · WebGL |
-| 🪄 | [**SpellSimulator**](https://github.com/Tamara1001/SpellSimulator) · [jugar](https://tamara1001.itch.io/spellsimulator) | Dibujás runas, una red neuronal local las reconoce y el mundo reacciona con físicas. Multijugador en red, duelo 1v1 y pensado para VR. Basado en el proyecto fan de cosykid. | Unity 6 · C# · Sentis · Netcode |
+| 🪄 | [**SpellSimulator**](https://github.com/Tamara1001/SpellSimulator) · [jugar](https://tamara1001.itch.io/glyphatelier) | Dibujás runas, una red neuronal local las reconoce y el mundo reacciona con físicas. Multijugador en red, duelo 1v1 y pensado para VR. Basado en el proyecto fan de cosykid. | Unity 6 · C# · Sentis · Netcode |
 | 🏭 | [**Simulador LOTO**](https://github.com/Tamara1001/Capacitacion) · [jugar](https://tamara1001.itch.io/capacitacion-loto) | Demo 3D de capacitación laboral: bloqueo y etiquetado de energías peligrosas, con modo guiado y de evaluación. | Unity 6 · C# · Blender · WebGL |
 | 💬 | [**Still Typing...**](https://github.com/Tamara1001/StillTyping) · [jugar](https://tamara1001.itch.io/stilltyping) | Aventura narrativa 2D para la Women Game Jam: armás frases bajo presión para aprender a decir que no. Testeada con bots. | Unity 6 · C# · WebGL |
 | 🎣 | [**Fish or Die**](https://github.com/Tamara1001/FishOrDie) · [jugar](https://tamara1001.itch.io/fishordie) | Party game local para 2 a 6 jugadores con una sola tecla por persona. Lobby drop-in y música dinámica. | Unity 2D · C# · Input System |
-| 🎯 | [**Simulador Balístico 3D**](https://github.com/Tamara1001/SimuladorBalistica) · [jugar](https://tamara1001.itch.io/simuladorbalistico) | Física de proyectiles con estructuras destructibles, arquitectura MVC y persistencia en la nube. | Unity · C# · UGS |
+| 🎯 | [**Simulador Balístico 3D**](https://github.com/Tamara1001/SimuladorBalistica) | Física de proyectiles con estructuras destructibles, arquitectura MVC y persistencia en la nube. | Unity · C# · UGS |
+| 📦 | [**Estación de Clasificación**](https://github.com/Tamara1001/ArticulationBody) · [jugar](https://tamara1001.itch.io/clasificacioncajas) | Estación de paquetería resuelta con `ArticulationBody`: 9 cuerpos, 4 tipos de joint y 5 drives. Mide altura y masa de cada caja y la lleva a uno de 4 destinos. | Unity · C# · Física |
+| 🐾 | [**Mascota**](https://github.com/Tamara1001/claude-mascota) · [**Neon Rain**](https://github.com/Tamara1001/claude-neon-rain) | Dos mods para Claude Desktop: una mascota pixel que reacciona a lo que hace Claude, con panel de tarjetas de uso; y un tema de ciudad de neón bajo la lluvia dibujada en celdas ASCII. | TypeScript · mods de Claude |
 
 <p align="center">
   <a href="https://dopaminemaxxingweb.vercel.app/"><img src="assets/dopaminemaxxing/mesa-ruleta.webp" alt="DopamineMaxxing: la mesa de la ruleta" width="24%" /></a>
@@ -100,7 +106,7 @@ Además de juegos, me estoy metiendo en otras áreas:
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=unity,cs,dotnet,java,python,react,vite,tailwind,js,nodejs,blender,cpp,arduino,git,github,vscode,visualstudio&theme=dark" alt="Skills" />
+<img src="https://skillicons.dev/icons?i=unity,cs,dotnet,java,python,ts,react,vite,tailwind,js,nodejs,blender,cpp,arduino,git,github,vscode,visualstudio&theme=dark" alt="Skills" />
 
 </div>
 
