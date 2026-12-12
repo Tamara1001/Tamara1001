@@ -94,6 +94,21 @@
   <a href="https://dopaminemaxxingweb.vercel.app/"><img src="assets/dopaminemaxxing/mesa-ejercito.webp" alt="DopamineMaxxing: la mesa del ejército" width="24%" /></a>
 </p>
 
+### 📸 Un vistazo
+
+<table>
+<tr>
+<td width="33%" align="center"><a href="https://tamara1001.itch.io/glyphatelier"><img src="assets/proyectos/spellsimulator.webp" alt="SpellSimulator: la casa del hechicero" width="100%" /></a><br/><sub><b>SpellSimulator</b></sub></td>
+<td width="33%" align="center"><a href="https://tamara1001.itch.io/clasificacioncajas"><img src="assets/proyectos/clasificacion.webp" alt="Estación de Clasificación con ArticulationBody" width="100%" /></a><br/><sub><b>Estación de Clasificación</b></sub></td>
+<td width="33%" align="center"><a href="https://tamara1001.itch.io/stilltyping"><img src="assets/proyectos/stilltyping.webp" alt="Still Typing...: el chat con Valerie" width="100%" /></a><br/><sub><b>Still Typing...</b></sub></td>
+</tr>
+<tr>
+<td width="33%" align="center"><a href="https://tamara1001.itch.io/fishordie"><img src="assets/proyectos/fishordie.webp" alt="Fish or Die: menú principal" width="100%" /></a><br/><sub><b>Fish or Die</b></sub></td>
+<td width="33%" align="center"><a href="https://tamara1001.itch.io/capacitacion-loto"><img src="assets/proyectos/loto.webp" alt="Simulador LOTO: bomba centrífuga" width="100%" /></a><br/><sub><b>Simulador LOTO</b></sub></td>
+<td width="33%" align="center"><a href="https://github.com/Tamara1001/claude-neon-rain"><img src="assets/proyectos/neon-rain.webp" alt="Neon Rain: tema de neón para Claude Desktop" width="100%" /></a><br/><sub><b>Neon Rain (mod de Claude)</b></sub></td>
+</tr>
+</table>
+
 ## 🌱 Lo que estoy aprendiendo
 
 Además de juegos, me estoy metiendo en otras áreas:
