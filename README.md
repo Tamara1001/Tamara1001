@@ -32,7 +32,7 @@
 
 📫 **Open to opportunities** in game and simulation development. Reach me at [contactotamara1001@gmail.com](mailto:contactotamara1001@gmail.com).
 
-- 🎮 Studying **Simulator and Video Game Production**. I program in **Unity (C#)**.
+- 🎮 Studying **Simulator and Video Game Production**. I program in **Unity (C#)** and also make web games with **Three.js**.
 - 🧪 I love **simulators**: physics, reactive systems, and tools that actually teach something.
 - 📺 I **stream** on Twitch.
 - 🌱 I'm learning **web development** and **Android apps**, and I know a bit of **Python**.
@@ -44,8 +44,10 @@
 
 | Project | What it is | Stack |
 |---|---|---|
+| [**Organ-ize**](https://github.com/Tamara1001/Organ-ize) · [play](https://tamara1001.itch.io/organ-ize) | A calm game about tidying up a university's anatomy storeroom: 115 bones and organs, five first-person rooms, a quiz and a tabletop sorting mode. Free in the browser. | TypeScript · Three.js |
+| [**1001 Empanadas**](https://tamara1001.itch.io/1001empanadas) | You told your aunt you own an empanada factory; now build it before she visits. A 3D first-person incremental that goes from crimping by hand to belts, machines and robots. Playable prototype. | TypeScript · Three.js |
+| [**Glyph Atelier**](https://tamara1001.itch.io/glyphatelier) · [code](https://github.com/Tamara1001/SpellSimulator) | A magic sandbox where spells are drawn: a local neural network recognizes your seal and the world reacts with physics. Online multiplayer for up to 4, designed for PC and VR. Team project, based on cosykid's fan project. | Unity 6 · C# · Sentis · Netcode |
 | [**DopamineMaxxing**](https://dopaminemaxxingweb.vercel.app/) · [play](https://tamara1001.itch.io/dopaminemaxxing) | A tabletop incremental: roulette, dice board, fishing and an army that fights on its own while you play something else. Four casino-style minigames at once, with an upgrade tree. Free in the browser. | Unity · C# · WebGL |
-| [**SpellSimulator**](https://github.com/Tamara1001/SpellSimulator) · [play](https://tamara1001.itch.io/glyphatelier) | A spell sandbox: you draw runes, a local neural network recognizes them and the world reacts with physics. Online multiplayer, 1v1 duels, built with VR in mind. Based on cosykid's fan project. | Unity 6 · C# · Sentis · Netcode |
 | [**LOTO Simulator**](https://github.com/Tamara1001/Capacitacion) · [play](https://tamara1001.itch.io/capacitacion-loto) | 3D workplace-training demo on lockout/tagout of hazardous energy, with guided and assessment modes. | Unity 6 · C# · Blender · WebGL |
 | [**Still Typing...**](https://github.com/Tamara1001/StillTyping) · [play](https://tamara1001.itch.io/stilltyping) | 2D narrative game for the Women Game Jam: build sentences under pressure to learn to say no. Tested with automated bots. | Unity 6 · C# · WebGL |
 | [**Fish or Die**](https://github.com/Tamara1001/FishOrDie) · [play](https://tamara1001.itch.io/fishordie) | Local party game for 2 to 6 players, one key each. Drop-in lobby and dynamic music. | Unity 2D · C# · Input System |
@@ -66,7 +68,7 @@
 
 ## ✨ Sobre mí
 
-- 🎮 Estudio **Producción de Simuladores y Videojuegos** y programo en **Unity (C#)**.
+- 🎮 Estudio **Producción de Simuladores y Videojuegos** y programo en **Unity (C#)**. También hago juegos web con **Three.js**.
 - 🧪 Me enamoran los **simuladores**: física, sistemas que reaccionan y herramientas que enseñan algo de verdad.
 - 📺 Hago **streams** en Twitch.
 - 🌱 Estoy aprendiendo **desarrollo web** y **apps Android**, y sé un poquito de **Python**.
@@ -78,8 +80,10 @@
 
 | | Proyecto | Qué es | Stack |
 |:-:|---|---|---|
+| 🦴 | [**Organ-ize**](https://github.com/Tamara1001/Organ-ize) · [jugar](https://tamara1001.itch.io/organ-ize) | Juego tranquilo de ordenar el depósito de anatomía de una facultad: 115 huesos y órganos, cinco salas en primera persona, un quiz y un modo para ordenar en la mesa. Gratis en el navegador. | TypeScript · Three.js |
+| 🥟 | [**1001 Empanadas**](https://tamara1001.itch.io/1001empanadas) | Le dijiste a tu tía que tenés una fábrica de empanadas; ahora construila antes de que venga. Incremental 3D en primera persona: del repulgue a mano a las cintas, las máquinas y los robots. Prototipo jugable. | TypeScript · Three.js |
+| 🪄 | [**Glyph Atelier**](https://tamara1001.itch.io/glyphatelier) · [código](https://github.com/Tamara1001/SpellSimulator) | Sandbox de hechicería donde la magia se dibuja: una red neuronal local reconoce tu sello y el mundo reacciona con físicas. Multijugador en red para hasta 4, pensado para PC y VR. Proyecto en equipo, basado en el proyecto fan de cosykid. | Unity 6 · C# · Sentis · Netcode |
 | 🎰 | [**DopamineMaxxing**](https://dopaminemaxxingweb.vercel.app/) · [jugar](https://tamara1001.itch.io/dopaminemaxxing) | Incremental de mesa: ruleta, tablero de dados, pesca y un ejército que pelea solo mientras jugás otra cosa. Cuatro minijuegos de salón a la vez, con árbol de mejoras. Gratis en el navegador. | Unity · C# · WebGL |
-| 🪄 | [**SpellSimulator**](https://github.com/Tamara1001/SpellSimulator) · [jugar](https://tamara1001.itch.io/glyphatelier) | Dibujás runas, una red neuronal local las reconoce y el mundo reacciona con físicas. Multijugador en red, duelo 1v1 y pensado para VR. Basado en el proyecto fan de cosykid. | Unity 6 · C# · Sentis · Netcode |
 | 🏭 | [**Simulador LOTO**](https://github.com/Tamara1001/Capacitacion) · [jugar](https://tamara1001.itch.io/capacitacion-loto) | Demo 3D de capacitación laboral: bloqueo y etiquetado de energías peligrosas, con modo guiado y de evaluación. | Unity 6 · C# · Blender · WebGL |
 | 💬 | [**Still Typing...**](https://github.com/Tamara1001/StillTyping) · [jugar](https://tamara1001.itch.io/stilltyping) | Aventura narrativa 2D para la Women Game Jam: armás frases bajo presión para aprender a decir que no. Testeada con bots. | Unity 6 · C# · WebGL |
 | 🎣 | [**Fish or Die**](https://github.com/Tamara1001/FishOrDie) · [jugar](https://tamara1001.itch.io/fishordie) | Party game local para 2 a 6 jugadores con una sola tecla por persona. Lobby drop-in y música dinámica. | Unity 2D · C# · Input System |
@@ -98,12 +102,16 @@
 
 <table>
 <tr>
-<td width="33%" align="center"><a href="https://tamara1001.itch.io/glyphatelier"><img src="assets/proyectos/spellsimulator.webp" alt="SpellSimulator: la casa del hechicero" width="100%" /></a><br/><sub><b>SpellSimulator</b></sub></td>
-<td width="33%" align="center"><a href="https://tamara1001.itch.io/clasificacioncajas"><img src="assets/proyectos/clasificacion.webp" alt="Estación de Clasificación con ArticulationBody" width="100%" /></a><br/><sub><b>Estación de Clasificación</b></sub></td>
-<td width="33%" align="center"><a href="https://tamara1001.itch.io/stilltyping"><img src="assets/proyectos/stilltyping.webp" alt="Still Typing...: el chat con Valerie" width="100%" /></a><br/><sub><b>Still Typing...</b></sub></td>
+<td width="33%" align="center"><a href="https://tamara1001.itch.io/organ-ize"><img src="assets/proyectos/organ-ize.webp" alt="Organ-ize: la sala de huesos" width="100%" /></a><br/><sub><b>Organ-ize</b></sub></td>
+<td width="33%" align="center"><a href="https://tamara1001.itch.io/1001empanadas"><img src="assets/proyectos/1001-empanadas.webp" alt="1001 Empanadas: la fábrica en el patio" width="100%" /></a><br/><sub><b>1001 Empanadas</b></sub></td>
+<td width="33%" align="center"><a href="https://tamara1001.itch.io/glyphatelier"><img src="assets/proyectos/glyph-atelier.webp" alt="Glyph Atelier: la biblioteca de la torre" width="100%" /></a><br/><sub><b>Glyph Atelier</b></sub></td>
 </tr>
 <tr>
+<td width="33%" align="center"><a href="https://tamara1001.itch.io/clasificacioncajas"><img src="assets/proyectos/clasificacion.webp" alt="Estación de Clasificación con ArticulationBody" width="100%" /></a><br/><sub><b>Estación de Clasificación</b></sub></td>
+<td width="33%" align="center"><a href="https://tamara1001.itch.io/stilltyping"><img src="assets/proyectos/stilltyping.webp" alt="Still Typing...: el chat con Valerie" width="100%" /></a><br/><sub><b>Still Typing...</b></sub></td>
 <td width="33%" align="center"><a href="https://tamara1001.itch.io/fishordie"><img src="assets/proyectos/fishordie.webp" alt="Fish or Die: menú principal" width="100%" /></a><br/><sub><b>Fish or Die</b></sub></td>
+</tr>
+<tr>
 <td width="33%" align="center"><a href="https://tamara1001.itch.io/capacitacion-loto"><img src="assets/proyectos/loto.webp" alt="Simulador LOTO: bomba centrífuga" width="100%" /></a><br/><sub><b>Simulador LOTO</b></sub></td>
 <td width="33%" align="center"><a href="https://github.com/Tamara1001/claude-neon-rain"><img src="assets/proyectos/neon-rain.webp" alt="Neon Rain: tema de neón para Claude Desktop" width="100%" /></a><br/><sub><b>Neon Rain (mod de Claude)</b></sub></td>
 </tr>
@@ -121,7 +129,7 @@ Además de juegos, me estoy metiendo en otras áreas:
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=unity,cs,dotnet,java,python,ts,react,vite,tailwind,js,nodejs,blender,cpp,arduino,git,github,vscode,visualstudio&theme=dark" alt="Skills" />
+<img src="https://skillicons.dev/icons?i=unity,cs,dotnet,java,python,ts,react,vite,threejs,tailwind,js,nodejs,blender,cpp,arduino,git,github,vscode,visualstudio&theme=dark" alt="Skills" />
 
 </div>
 
