@@ -10,7 +10,7 @@
 
 <br/>
 
-[![Web](https://img.shields.io/badge/web-tamara1001.vercel.app-5E54B0?style=for-the-badge&logo=vercel&logoColor=F4C66E&labelColor=2F1650)](https://tamara1001.vercel.app)
+[![Web](https://img.shields.io/badge/web-tamara1001.com.ar-5E54B0?style=for-the-badge&logo=vercel&logoColor=F4C66E&labelColor=2F1650)](https://tamara1001.com.ar)
 [![itch.io](https://img.shields.io/badge/itch.io-tamara1001-8549C0?style=for-the-badge&logo=itchdotio&logoColor=F4C66E&labelColor=2F1650)](https://tamara1001.itch.io)
 [![Twitch](https://img.shields.io/badge/Twitch-tamara1001-8B4F8E?style=for-the-badge&logo=twitch&logoColor=F4C66E&labelColor=2F1650)](https://twitch.tv/tamara1001)
 [![X](https://img.shields.io/badge/X-@Tami__1001-5E54B0?style=for-the-badge&logo=x&logoColor=F4C66E&labelColor=2F1650)](https://x.com/Tami_1001)
